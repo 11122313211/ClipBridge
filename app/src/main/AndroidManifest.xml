@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 严格离线：刻意不申请 INTERNET、ACCESS_NETWORK_STATE 与 QUERY_ALL_PACKAGES 权限 -->
+
+    <queries>
+        <!-- 小米澎湃OS / 讯飞 / 搜狗 / 百度 / 微信 / Gboard / 三星等主流输入法可见性声明 -->
+        <package android:name="com.miui.phrase" />
+        <package android:name="com.xiaomi.type" />
+        <package android:name="com.iflytek.inputmethod" />
+        <package android:name="com.iflytek.inputmethod.miui" />
+        <package android:name="com.sohu.inputmethod.sogou" />
+        <package android:name="com.baidu.input" />
+        <package android:name="com.tencent.wetype" />
+        <package android:name="com.google.android.inputmethod.latin" />
+        <package android:name="com.samsung.android.honeyboard" />
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:enableOnBackInvokedCallback="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:resizeableActivity="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ClipBridge">
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode|density"
+            android:exported="true"
+            android:resizeableActivity="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".service.ClipAccessibilityService"
+            android:exported="false"
+            android:label="@string/accessibility_service_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice.AccessibilityService"
+                android:resource="@xml/accessibility_service_config" />
+        </service>
+
+    </application>
+
+</manifest>

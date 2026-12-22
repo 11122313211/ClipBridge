@@ -1,0 +1,21 @@
+# Gradle & Android build artifacts
+.gradle/
+build/
+app/build/
+captures/
+.cxx/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Signing keys & release binaries (upload APK via GitHub Releases instead)
+*.jks
+*.keystore
+release/
+*.apk
+*.aab
+keystore.properties
+.env

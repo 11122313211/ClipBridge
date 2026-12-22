@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞
+    url: https://github.com/11122313211/ClipBridge/security/advisories
+    about: 请私下报告安全漏洞，不要公开贴出利用细节。
+  - name: 贡献指南
+    url: https://github.com/11122313211/ClipBridge/blob/main/CONTRIBUTING.md
+    about: 提交代码或文档前请先阅读。

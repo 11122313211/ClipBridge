@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClipBridge 剪贴板</string>
+    <string name="accessibility_service_label">ClipBridge 剪贴板迁移辅助服务</string>
+    <string name="accessibility_service_desc">纯离线辅助工具：可选用于跨输入法剪贴板自动采集与系统常用语批量录入。不申请任何联网权限，常规手动剪贴板管理无需开启。</string>
+</resources>
